@@ -1,0 +1,35 @@
+{
+  "name": "react-maldives-map",
+  "version": "1.0.0",
+  "description": "Interactive Maldives atoll map component for React",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "test": "jest"
+  },
+  "keywords": [
+    "react",
+    "maldives",
+    "map",
+    "atoll",
+    "travel",
+    "interactive",
+    "component"
+  ],
+  "author": "YEIN <contact@yein.cn>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chenxinzhou-star/react-maldives-map.git"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "react": "^18.0.0",
+    "rollup": "^3.0.0"
+  },
+  "homepage": "https://yein.cn"
+}
